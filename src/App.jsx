@@ -66,7 +66,7 @@ export default function App() {
     }
   }
 
-  const whatsappUrl = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(CONFIG.whatsappMessage)}`;
+  const whatsappUrl = CONFIG.whatsappGroupUrl;
 
   return (
     <main className="page">
@@ -91,8 +91,11 @@ export default function App() {
           )}
         </header>
 
-        <h1>Stay in touch</h1>
-        <p className="intro">Leave your details and we’ll get in touch.</p>
+        <h1>Lucky Draw Participation</h1>
+        <p className="intro">
+          <span>Get a chance to take home a piece of NUKH</span>
+          <span>absolutely FREE! 🎁</span>
+        </p>
 
         <form onSubmit={handleSubmit} noValidate>
           <label htmlFor="name">Name</label>
